@@ -2,6 +2,8 @@
 
 Speaker Mixer plays Windows audio on multiple wired, USB, and Bluetooth outputs. It includes per-speaker volume, a five-band spectrum, and adjustable delay for lining up playback.
 
+[Visit the Speaker Mixer website](https://speaker-mixer.vercel.app/)
+
 [Download Speaker Mixer Setup for Windows](https://github.com/lucassultana77-botdev/speaker-mixer/releases/latest/download/Speaker-Mixer-Setup.exe)
 
 Run the installer to install Speaker Mixer for your Windows account. Close any running copy before updating.
